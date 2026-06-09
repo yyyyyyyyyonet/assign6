@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/assign5.dir/src/GameObjectFactory.cpp.o.d"
   "CMakeFiles/assign5.dir/src/Player.cpp.o"
   "CMakeFiles/assign5.dir/src/Player.cpp.o.d"
+  "CMakeFiles/assign5.dir/src/Projectile.cpp.o"
+  "CMakeFiles/assign5.dir/src/Projectile.cpp.o.d"
   "CMakeFiles/assign5.dir/src/Renderer.cpp.o"
   "CMakeFiles/assign5.dir/src/Renderer.cpp.o.d"
   "CMakeFiles/assign5.dir/src/main.cpp.o"

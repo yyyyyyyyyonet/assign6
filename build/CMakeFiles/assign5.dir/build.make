@@ -142,10 +142,24 @@ CMakeFiles/assign5.dir/src/Player.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/assign5.dir/src/Player.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/yonet/assign5/src/Player.cpp -o CMakeFiles/assign5.dir/src/Player.cpp.s
 
+CMakeFiles/assign5.dir/src/Projectile.cpp.o: CMakeFiles/assign5.dir/flags.make
+CMakeFiles/assign5.dir/src/Projectile.cpp.o: /Users/yonet/assign5/src/Projectile.cpp
+CMakeFiles/assign5.dir/src/Projectile.cpp.o: CMakeFiles/assign5.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/assign5.dir/src/Projectile.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/assign5.dir/src/Projectile.cpp.o -MF CMakeFiles/assign5.dir/src/Projectile.cpp.o.d -o CMakeFiles/assign5.dir/src/Projectile.cpp.o -c /Users/yonet/assign5/src/Projectile.cpp
+
+CMakeFiles/assign5.dir/src/Projectile.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/assign5.dir/src/Projectile.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/yonet/assign5/src/Projectile.cpp > CMakeFiles/assign5.dir/src/Projectile.cpp.i
+
+CMakeFiles/assign5.dir/src/Projectile.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/assign5.dir/src/Projectile.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/yonet/assign5/src/Projectile.cpp -o CMakeFiles/assign5.dir/src/Projectile.cpp.s
+
 CMakeFiles/assign5.dir/src/Renderer.cpp.o: CMakeFiles/assign5.dir/flags.make
 CMakeFiles/assign5.dir/src/Renderer.cpp.o: /Users/yonet/assign5/src/Renderer.cpp
 CMakeFiles/assign5.dir/src/Renderer.cpp.o: CMakeFiles/assign5.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/assign5.dir/src/Renderer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/assign5.dir/src/Renderer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/assign5.dir/src/Renderer.cpp.o -MF CMakeFiles/assign5.dir/src/Renderer.cpp.o.d -o CMakeFiles/assign5.dir/src/Renderer.cpp.o -c /Users/yonet/assign5/src/Renderer.cpp
 
 CMakeFiles/assign5.dir/src/Renderer.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/assign5.dir/src/Renderer.cpp.s: cmake_force
 CMakeFiles/assign5.dir/src/main.cpp.o: CMakeFiles/assign5.dir/flags.make
 CMakeFiles/assign5.dir/src/main.cpp.o: /Users/yonet/assign5/src/main.cpp
 CMakeFiles/assign5.dir/src/main.cpp.o: CMakeFiles/assign5.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/assign5.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/assign5.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/assign5.dir/src/main.cpp.o -MF CMakeFiles/assign5.dir/src/main.cpp.o.d -o CMakeFiles/assign5.dir/src/main.cpp.o -c /Users/yonet/assign5/src/main.cpp
 
 CMakeFiles/assign5.dir/src/main.cpp.i: cmake_force
@@ -177,6 +191,7 @@ assign5_OBJECTS = \
 "CMakeFiles/assign5.dir/src/GameObject.cpp.o" \
 "CMakeFiles/assign5.dir/src/GameObjectFactory.cpp.o" \
 "CMakeFiles/assign5.dir/src/Player.cpp.o" \
+"CMakeFiles/assign5.dir/src/Projectile.cpp.o" \
 "CMakeFiles/assign5.dir/src/Renderer.cpp.o" \
 "CMakeFiles/assign5.dir/src/main.cpp.o"
 
@@ -188,12 +203,13 @@ assign5: CMakeFiles/assign5.dir/src/GameManager.cpp.o
 assign5: CMakeFiles/assign5.dir/src/GameObject.cpp.o
 assign5: CMakeFiles/assign5.dir/src/GameObjectFactory.cpp.o
 assign5: CMakeFiles/assign5.dir/src/Player.cpp.o
+assign5: CMakeFiles/assign5.dir/src/Projectile.cpp.o
 assign5: CMakeFiles/assign5.dir/src/Renderer.cpp.o
 assign5: CMakeFiles/assign5.dir/src/main.cpp.o
 assign5: CMakeFiles/assign5.dir/build.make
 assign5: /opt/homebrew/lib/libraylib.dylib
 assign5: CMakeFiles/assign5.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable assign5"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/yonet/assign5/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable assign5"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/assign5.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

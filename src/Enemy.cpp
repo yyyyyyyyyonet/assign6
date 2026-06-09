@@ -1,11 +1,22 @@
 #include "Enemy.h"
 #include "raylib.h"
+#include <cmath>
 
 Enemy::Enemy(Vector2 pos, std::string t)
-    : GameObject(pos, RED, 20.0f), type(std::move(t)) {}
+    : GameObject(pos, RED, 20.0f), type(std::move(t)), speed(80.0f) {}
 
 void Enemy::update(float dt) {
     // 靜止敵人
+}
+
+void Enemy::update(float dt, Vector2 playerPos) {
+    float dx = playerPos.x - position.x;
+    float dy = playerPos.y - position.y;
+    float dist = std::sqrt(dx * dx + dy * dy);
+    if (dist > 0) {
+        position.x += (dx / dist) * speed * dt;
+        position.y += (dy / dist) * speed * dt;
+    }
 }
 
 void Enemy::draw() const {

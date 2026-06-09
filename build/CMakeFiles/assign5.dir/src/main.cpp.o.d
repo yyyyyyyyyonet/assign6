@@ -354,7 +354,8 @@ CMakeFiles/assign5.dir/src/main.cpp.o: /Users/yonet/assign5/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer \
   /Users/yonet/assign5/include/GameObject.h \
   /Users/yonet/assign5/include/Player.h \
-  /Users/yonet/assign5/include/Renderer.h \
+  /Users/yonet/assign5/include/Projectile.h \
+  /Users/yonet/assign5/include/Enemy.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/string \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdio \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/string_view \
@@ -366,5 +367,5 @@ CMakeFiles/assign5.dir/src/main.cpp.o: /Users/yonet/assign5/src/main.cpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/wctype.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/wctype.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types/_wctrans_t.h \
-  /Users/yonet/assign5/include/GameObjectFactory.h \
-  /Users/yonet/assign5/include/Enemy.h
+  /Users/yonet/assign5/include/Renderer.h \
+  /Users/yonet/assign5/include/GameObjectFactory.h
